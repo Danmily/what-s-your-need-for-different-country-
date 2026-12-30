@@ -53,3 +53,44 @@ for (const c of countryList) for(const city of ['',...provinces.keys()]){
     count++
 }
 console.log('Planner checks passed. Routing combinations:',count)
+
+// Keep all the illustrated walkthroughs usable in the standalone HTML.
+const library=js.split('// BEGIN FORM LIBRARY')[1].split('// END FORM LIBRARY')[0]
+const {chapters,fieldSources,community}=runInNewContext(
+    library+'\n;({chapters,fieldSources,community})',{sites,urls})
+const source=key=>fieldSources[key]||sites[key]||urls[key]||key
+assert.deepEqual(Object.keys(chapters).sort(),[...countryList,'中国护照'].sort())
+let topics=0, fields=0, references=0
+for(const [c,book] of Object.entries(chapters)){
+    assert(book.portal && book.path && book.links.length && book.steps.length>=3,c)
+    for(const [key,title] of book.links){
+        assert(title)
+        assert.equal(new URL(source(key)).protocol,'https:')
+    }
+    for(const s of book.steps){
+        assert(s.head && s.caption && s.tip && s.rows.length>=3,c+' '+s.head)
+        if(s.art)assert(s.art.length>1)
+        if(s.original){
+            assert.equal(new URL(source(s.original[0])).protocol,'https:')
+            references++
+        }
+        for(const row of s.rows){
+            assert.equal(row.length,3)
+            assert(row.every(v=>v.trim()))
+            assert.doesNotMatch(row.join(' '),/undefined|@B|@F|\+city\+|\+first\+|\+en\+/)
+            fields++
+        }
+        topics++
+    }
+}
+assert.match(chapters.法国.steps[4].original[0],/#page=8$/)
+assert.equal(chapters.法国.steps[4].rows[1][1],'France')
+assert.equal(chapters.法国.steps[4].rows[2][1],'Italy')
+assert.match(chapters.德国.steps[1].rows.flat().join(' '),/Geburtsdatum/)
+assert.match(chapters.加拿大.steps[2].rows.flat().join(' '),/UCI/)
+assert.match(chapters.韩国.steps[4].rows.flat().join(' '),/美元/)
+for(const [c,[key,title,description]] of Object.entries(community)){
+    assert(chapters[c] && title && description)
+    assert.equal(new URL(source(key)).hostname,'www.rednote.com')
+}
+console.log('Form guide checks passed.',{topics,fields,references})

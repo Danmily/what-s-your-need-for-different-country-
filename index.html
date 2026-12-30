@@ -44,13 +44,135 @@ header{gap:22px}header>div:first-child{white-space:nowrap}header small{margin-le
 #planner .passportGuide a:after{margin-left:10px}
 @media print{#planner .passportGuide[open]{display:block!important}#planner .passportGuide a{display:block}#planner .passportGuide a:after{margin:0}
 #planner .links a,#planner .ticket a{font-size:11px;line-height:1.4}#planner .links a:after,#planner .ticket a:after{font-size:9px}}
+
+/* Annotated application field guides */
+.formOpen{display:flex;width:100%;align-items:center;text-align:left;gap:15px;margin:15px 0 0;background:linear-gradient(100deg,#edf3ff,#fff);border:1px solid #cbdcfa;border-radius:15px;padding:14px 21px;color:#17315d}
+.formOpen:hover{border-color:#8cabe9;background:#e9f1ff}
+.formOpen b{font-size:17px;display:block}
+.formOpen small{display:block}
+.formOpen em{font-style:normal;white-space:nowrap;margin-left:auto;color:#174dc8;font-weight:600;font-size:14px}
+.formOpen svg{flex:none}
+#book{display:block;--ink:#16366d;--blue:#154dbb;--green:#006b65;--mint:#e3f6f2;--rule:#dae4f3}
+#book button:disabled{opacity:.46;cursor:default}
+#book button{line-height:1.45}
+.bookTools{display:flex;gap:12px;align-items:center;margin-bottom:17px}
+#book .bookTools button,#book #bookSelect,#book #fieldQuery{display:block;font-size:14px;height:42px;border:1px solid #d7dfec;color:var(--ink);white-space:nowrap}
+#book #bookSelect{width:162px;font-weight:600}
+.fieldLookup{position:relative;flex:1}
+#fieldResults{z-index:5;position:absolute;top:calc(100% + 5px);left:0;right:0;background:white;border-radius:10px;border:1px solid var(--rule);padding:6px;box-shadow:0 10px 30px #19346925;max-height:min(360px,52vh);overflow:auto}
+#fieldResults button{width:100%;display:flex!important;flex-direction:column;align-items:flex-start;height:auto!important;border:0!important;text-align:left;white-space:normal!important}
+#fieldResults span,.empty{color:#546682;font-size:13px;overflow-wrap:anywhere}
+.bookHead{display:flex;align-items:center;justify-content:space-between;gap:20px;border-radius:17px;padding:25px 30px;background:radial-gradient(ellipse at 92% 160%,#3975e5 0%,#2456c6 50%,transparent 51%),linear-gradient(110deg,#102d70,#154dbe);color:white}
+.bookHead h1{font-size:29px;margin:6px 0}
+.bookHead small{color:#c7d9fb;letter-spacing:1px}
+#book .mainSource{border-radius:10px;padding:11px 16px;background:#fff;color:#133f97;margin:0;max-width:320px}
+.mainSource:after,.storyNote a:after{margin-left:8px}
+.bookFine{font-size:13px;color:#536885;margin:13px 3px 17px}
+.ownTrip{padding:13px 18px;border-radius:12px;background:var(--mint);font-size:14px;color:#185859;margin-top:12px}
+.bookLayout{display:grid;grid-template-columns:218px minmax(0,1fr);gap:20px;align-items:start}
+.bookSide{padding:18px 12px;position:sticky;top:14px;max-height:calc(100vh - 28px);overflow:auto}
+.bookSide h3{font-size:15px;margin:0 12px 13px}
+.bookSteps{display:flex;flex-direction:column;gap:5px;position:relative}
+.bookSteps button{display:flex;align-items:center;gap:10px;text-align:left;border:none;font-size:14px;padding:12px 10px;color:#364e71}
+.bookSteps span{font:600 12px/1.6 ui-monospace,monospace;color:#6a7d97}
+.bookSteps [aria-current=step]{background:var(--blue);color:white;font-weight:700}
+.bookSteps [aria-current=step] span{color:#d9ecff}
+.bookCount{font-size:12px;color:#647491;padding:14px 7px 0;border-top:1px solid var(--rule);margin:12px 4px 0}
+.bookBody{min-width:0}
+.bookBody section{padding:24px 26px;box-shadow:0 5px 14px #203e6f05}
+.formKicker{font-size:12px;font-weight:650;color:var(--green);letter-spacing:1.1px;margin-bottom:4px}
+.fieldPanel h2{font-size:21px;line-height:1.45}
+.demoGrid{display:grid;grid-template-columns:.95fr 1.05fr;align-items:start;gap:22px;margin-top:18px}
+.sheetDemo{position:sticky;top:12px;border-radius:13px;border:1px solid #cedaee;overflow:hidden;background-color:#ecf2fc;background-image:radial-gradient(#cddbf1 1px,transparent 1px);background-size:12px 12px;color:var(--ink)}
+.demoTitle{background:#dae5f9;display:flex;align-items:center;justify-content:space-between;padding:9px 15px;font-size:12px;font-weight:600}
+.demoTitle span{display:flex;gap:4px}
+.demoTitle em{width:7px;height:7px;background:#91a9d6;border-radius:100%}
+.paper{margin:16px 15px 9px;padding:13px;border-radius:7px;background:white;box-shadow:0 3px 8px #112c6714;border:1px solid #d9e1ef}
+.formStamp{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:3px 3px 11px;border-bottom:2px solid #193767;font-size:13px;margin-bottom:8px;line-height:1.35}
+.formStamp small{white-space:nowrap;font-size:10px;color:var(--green);background:var(--mint);border-radius:5px;padding:3px 6px}
+.sampleLine{display:flex;align-items:center;gap:10px;text-align:left;width:100%;border-radius:8px;padding:9px;margin-top:5px;border:1px solid #dce4f1;font-size:14px;overflow-wrap:anywhere}
+.sampleLine i,.why i,.paperRow i{font:600 12px/22px system-ui;background:#e7eefb;border-radius:50%;min-width:22px;color:#224a90;text-align:center;display:inline-block}
+.sampleLine small{display:block;color:#536787;font-size:12px;line-height:1.35;margin-bottom:3px}
+.sampleLine[aria-pressed=true]{border-color:#36877e;background:#edfbf8}
+.sampleLine[aria-pressed=true] i,.why.lit i{background:var(--green);color:white}
+.demoHint{font-size:12px;text-align:center;padding:4px 7px 12px;color:#465f8c}
+.whyList{min-width:0}
+.why{display:flex;gap:10px;align-items:start;padding:11px 12px;border-radius:10px;font-size:14px;overflow-wrap:anywhere;scroll-margin-top:30px}
+.why b{line-height:1.45;display:block}
+.why p,.paperRow p{margin:3px 0 0;color:#475c7c;line-height:1.65}
+.why.lit{background:#ecf8f5;color:#07544f}
+.journey{display:flex;align-items:center;justify-content:center;gap:10px;border:1px solid #d2e2f8;padding:15px 12px;margin:15px 0;background:#f6f9ff;border-radius:12px}
+.journey span{border-radius:7px;padding:7px 12px;background:white;box-shadow:0 1px 5px #132c6112;color:var(--blue);font-size:14px;font-weight:600;text-align:center}
+.journey span:nth-child(3){background:#184eaf;color:white}
+.journey i{font:18px system-ui;color:#497cc8}
+.attention{margin:18px 0;padding:13px 16px;font-size:14px;border-radius:10px;background:#fff5db;color:#6a4a12}
+.attention b{margin-right:10px;white-space:nowrap}
+.bookActions{display:flex;justify-content:space-between;gap:8px}
+.bookActions button{padding:10px 16px;font-size:14px}
+.refs,.storyNote{margin-top:16px;padding:19px 22px;background:#fff;border:1px solid #e2e7ef;border-radius:16px;font-size:14px}
+.refs h3{margin:0;font-size:16px}
+.refs>div{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;padding-top:10px}
+.refs a{margin:0;font-size:13px}
+.storyNote a{display:block;width:fit-content;font-size:13px}
+.storyNote h3{margin:2px 0 4px}
+#printBook{display:none}
+@media(max-width:960px){
+.bookLayout{grid-template-columns:minmax(0,1fr);gap:12px}
+.bookSide{position:static;overflow:visible;max-height:none;background:none;border:none;padding:0}
+.bookSteps{flex-direction:row;overflow-x:auto;gap:6px;padding-bottom:5px}
+.bookSteps button{flex:none;padding:9px 12px;gap:5px}
+.bookSide h3,.bookCount{display:none}
+.bookTools{flex-wrap:wrap;gap:8px}
+}
+@media(max-width:730px){
+header .switch button{padding:6px 7px;font-size:12px}
+header{font-size:17px}
+.formOpen{padding:12px;gap:8px}.formOpen b{font-size:15px}.formOpen small{font-size:12px}.formOpen em{font-size:0}.formOpen em:after{content:'→';font-size:18px}.formOpen svg{width:36px}
+.bookHead{display:block;padding:18px;font-size:13px}.bookHead h1{font-size:24px}
+.bookHead small{font-size:11px}.bookFine{font-size:12px;margin-bottom:10px}
+#book .mainSource{width:fit-content;max-width:100%;margin-top:13px;padding:8px 12px;font-size:13px}
+.fieldLookup{flex-basis:100%;order:3}
+#book .bookTools button,#book #bookSelect{font-size:12px;height:36px;padding:5px 7px}
+#book #bookSelect{width:auto;flex:1;min-width:0;max-width:100%}
+.bookTools{gap:6px;margin-bottom:12px}
+.bookBody section{padding:16px 13px}
+.demoGrid{grid-template-columns:minmax(0,1fr);gap:12px;margin-top:12px}
+.sheetDemo{position:static}
+.paper{padding:10px;margin:10px 9px 5px}.demoHint{font-size:11px}
+.fieldPanel h2{font-size:19px}.sampleLine{padding:8px 7px}
+.why{padding:11px 7px}
+.journey{gap:5px;padding:10px 6px}
+.journey span{font-size:12px;padding:6px 5px;overflow-wrap:anywhere;text-wrap:balance}
+.refs>div{grid-template-columns:1fr}
+.bookActions button{padding:9px 10px;font-size:13px;white-space:normal}
+}
+@media(max-width:395px){
+header i{display:none}header .switch button{font-size:12px;padding:6px}
+#book .bookTools button,#book #bookSelect{font-size:11px;padding-inline:5px}
+}
+@media print{
+header,.formOpen,#book>*:not(#printBook){display:none!important}
+#book #printBook{display:block}
+#printBook h1{font-size:21px;margin-bottom:9px}
+#printBook h2{font-size:16px}
+.printedPart{margin-top:16px;break-inside:avoid}
+.paperRow{display:grid;grid-template-columns:1fr 1fr 2.2fr;border-bottom:1px solid #cad3e5;align-items:start;padding:7px 2px;gap:10px;font-size:11px;overflow-wrap:anywhere}
+.paperRow i{margin-right:5px}.paperRow p{margin:0;color:#20304e}
+#printBook .refs>div{display:block}#printBook .refs a{margin-top:5px}#printBook .attention{font-size:12px;margin-block:6px}
+#printBook .journey{padding:6px;margin:8px auto}#printBook .journey span{font-size:12px;color:black}
+}
+.panelTitle{display:flex;align-items:baseline;justify-content:space-between;gap:4px 14px;flex-wrap:wrap;margin-bottom:5px}
+.panelTitle .formKicker{margin:0}
+#book .panelTitle .pdfLink{font-size:13px;font-weight:600;margin:0;display:inline-block}
+
 </style>
-<header><div><i>✈︎</i>签前准备</div><small>中国大陆申请　/　普通护照　/　旅游</small><div class="switch"><button id="goPlanner">同行规划</button><button id="goGuide">各国指南</button></div></header>
+<header><div><i>✈︎</i>签前准备</div><small>中国大陆申请　/　普通护照　/　旅游</small><div class="switch"><button id="goPlanner">同行规划</button><button id="goGuide">各国指南</button><button id="goForms">填表图解</button></div></header>
 <main id="guide" hidden><aside><input type="search" id="search" aria-label="搜索目的地" placeholder="搜索国家或签证类型"><nav></nav><select aria-label="选择目的地"></select></aside>
 <article><section class="hero">
 <svg viewBox="0 0 340 170" preserveAspectRatio="xMaxYMid slice" aria-hidden="true">
 <circle cx="245" cy="117" r="82" fill="#ffbc63"/><path fill="#78adfc" d="M0 170L106 95 140 115 222 49 320 125 340 110V170"/><path fill="#edf6ff" d="M170 91L222 49 277 92 231 76 220 92 209 74Z"/><path fill="#356de1" d="M55 170L163 105 211 135 304 81 340 106V170"/><path fill="#0c318b" d="M135 170L230 130 247 136 340 91V170"/>
 <path d="M5 128Q96 93 107 56C119 11 48 76 124 68Q193 64 260 23" fill="none" stroke="white" stroke-width="1.5" stroke-dasharray="5 5"/><path transform="translate(273 20)rotate(-28)" fill="white" d="M-19 -1L-24 -9H-19L-11 -3H0L-10 -21H-4L10 -3H22Q33 0 22 3H10L-4 21H-10L0 3H-11L-19 9H-24Z"/></svg><div id="intro"></div></section>
+<div id="guideBook"></div>
 <div class="grid"><section><div class="row"><h2>材料清单</h2><span id="count"></span></div><progress aria-label="准备进度"></progress><div id="list"></div><div class="row actions"><button id="reset">清空勾选</button><button onclick="window.print()">打印 / 存为 PDF</button></div><p class="muted" id="save">勾选仅保存在本机浏览器。</p></section><div class="right"><section><h2>如何申请</h2><ol></ol><div class="note"></div></section><section><h2>申请入口与来源</h2><div id="links"></div></section></div></div></article></main>
 <main id="planner">
 <div id="starter">
@@ -70,7 +192,8 @@ header{gap:22px}header>div:first-child{white-space:nowrap}header small{margin-le
 <div class="row"><h2>按目的地查指南</h2><small>13 个目的地</small></div>
 <div id="destinations"></div>
 </div></main>
-<footer>整理于 2026-12-29 · 独立旅行指南，仅供行前准备。清单含条件性材料，请以所属领区和申请系统最新要求为准。预约、费用及审理时间请查官网，获签前慎订不可退的机酒。</footer>
+<main id="book" hidden></main>
+<footer>填表图解整理于 2026-12-30 · 独立旅行指南，仅供行前准备。清单含条件性材料，请以所属领区和申请系统最新要求为准。预约、费用及审理时间请查官网，获签前慎订不可退的机酒。</footer>
 <script>
 const urls={
   "0": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/applying-schengen-visa_en",
@@ -143,6 +266,7 @@ function render(){
  document.title=name+'旅游签证 · 签前准备'
  $('#guide select').value=current
  menu()
+ $('#guideBook').innerHTML=formCTAs(name)
  $('#intro').innerHTML='<div class="tag">VISA GUIDE　 /　 '+region+'</div><h1>'+name+'<span>'+en+'</span></h1>'+type
  $('ol').innerHTML=steps.split('|').map(s=>'<li>'+s+'</li>').join('')
  $('.note').innerHTML='<b>出发前提醒</b>'+note
@@ -154,7 +278,7 @@ function render(){
  const [title,hint]=item.split('｜')
  return '<label><input type="checkbox" '+(done[i]?'checked':'')+'><span><b>'+title+'</b><small>'+hint+'</small></span></label>'
  }).join('')
- const boxes=[...document.querySelectorAll('label input')]
+ const boxes=[...document.querySelectorAll('#list label input')]
  function update(){
  const state=memory[key]=boxes.map(b=>b.checked)
  const total=state.filter(Boolean).length
@@ -737,7 +861,7 @@ function sheet(job,ix,printing=false){
  const refs=d[8].filter(([k])=>!o.refs.some(r=>r[0]===k))
  const cityOptions=c==='美国'?Object.keys(usPlaces):['荷兰','法国'].includes(c)?Object.keys(tls):[]
  const alt=cityOptions.length&&!printing?'<div class="noprint"><label>另查办理点（以实际预约为准）<select id="findOffice" data-loc="'+c+'">'+opts(['',...cityOptions],'')+'</select></label><div id="otherPlace"></div></div>':''
- return cap+'<div class="planGrid"><div><div class="ticket"><small>'+d[3]+'</small><h3>'+o.title+'</h3>'+o.extra+route+(navigation?'<p class="muted">'+navigation+'</p>':'')+anchors(o.refs)+alt+'</div>'+
+ return cap+(printing?'':formCTAs(c,'plan'))+'<div class="planGrid"><div><div class="ticket"><small>'+d[3]+'</small><h3>'+o.title+'</h3>'+o.extra+route+(navigation?'<p class="muted">'+navigation+'</p>':'')+anchors(o.refs)+alt+'</div>'+
  '<div class="checks"><div class="row"><h3>个人准备清单</h3><small class="done">'+count+' / '+items.length+'</small></div><progress aria-label="个人准备进度" value="'+count+'" max="'+items.length+'"></progress>'+checklist+'</div></div>'+
  '<div><div class="steps"><h3>从申请到取件</h3>'+rows+'</div>'+mailHint+'<div class="note"><b>行前核对</b>'+d[6]+'</div><div class="links">'+anchors(refs)+'</div>'+
  (printing?'':'<details><summary>把预约或截止时间记到日历</summary><p class="muted">按北京时间填写实际通知上的时间。仅导出提醒，不会代为预约。</p><div class="schedule"><select id="kind" aria-label="提醒事项">'+opts(['预约办理','补件截止','寄件截止','领取护照'],'预约办理')+'</select><input id="appt" type="datetime-local" aria-label="北京时间">'+action('calendar','下载 .ics')+'</div></details>')+'</div></div>'
@@ -750,7 +874,7 @@ function passportGuide(people){
  '<li>准备居民身份证、合规照片和出入境证件申请表。换发带原护照，其他情形按服务指南核对补充资料。未满16岁通常需监护人陪同，带监护证明及监护人证件和复印件。登记备案人员等另核单位意见。</li>'+
  '<li>按预约单地址导航到出入境大厅，按现场指引签到取号、拍照或核验相片、填表。窗口交验材料，回答询问，按规定采集指纹和签名。核对信息、缴费、拿受理回执。</li>'+
  '<li>确认现场领取或特快专递，凭回执查询进度。领证后核对姓名拼音、出生日期、护照号及有效期，再用新证件填签证表。外国签证按目的地另行申请。</li></ol>'+
- href('passport4','国家移民管理局 · 查询与预约')+href('passport','普通护照签发服务指南')+'</details>'
+ formCTAs('中国护照','plan')+href('passport4','国家移民管理局 · 查询与预约')+href('passport','普通护照签发服务指南')+'</details>'
 }
 function showPlan(){
  const {jobs,plan,people,trip}=output
@@ -833,15 +957,520 @@ $('#analyze').onclick=()=>startPlan($('#story').value.trim())
 $('#manual').onclick=()=>startPlan('')
 document.querySelectorAll('#examples button').forEach((b,i)=>b.onclick=()=>{$('#story').value=examples[i];startPlan(examples[i])})
 $('#destinations').innerHTML=data.map(([f,c,en],i)=>action('guide','<span>'+f+'</span><div>'+c+'<small>'+en+'</small></div>',i)).join('')
+// BEGIN FORM LIBRARY
+// FIELD GUIDE DATA. Panel headings are topics, not the live portal's page numbers.
+// Each row pairs a label and a fictional value with an explanation.
+const fieldSources={
+  "fr": "https://france-visas.gouv.fr/documents/d/france-visas/fv_com_tutoriel_chinois",
+  "fr3": "https://france-visas.gouv.fr/en/faq",
+  "fr5": "https://france-visas.gouv.fr/en/web/france-visas/accueil",
+  "de3": "https://videx.diplo.de/videx/visum-erfassung/de/videx-kurzfristiger-aufenthalt",
+  "it": "https://ambpechino.esteri.it/wp-content/uploads/2023/04/schengen_visa_application_form.pdf",
+  "it4": "https://visa.vfsglobal.com/chn/zh/ita/attend-centre/what-to-bring",
+  "es3": "https://web.blscn.cn/beijing/chinese/guangzhou-implink.php",
+  "ch3": "https://visa.vfsglobal.com/chn/zh/che/apply-visa",
+  "ch4": "https://www.sem.admin.ch/en/visa-application-form",
+  "nl": "https://www.netherlandsworldwide.nl/visa-the-netherlands/visa-application-form",
+  "us": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/forms/ds-160-online-nonimmigrant-visa-application/ds-160-faqs.html",
+  "jp": "https://www.cn.emb-japan.go.jp/itpr_zh/visa_qa.html",
+  "kr": "https://www.visaforkorea-sh.com/info/visasample",
+  "kr4": "https://www.visaforkorea-bj.com/upload/220207%20%E7%AD%BE%E8%AF%81%E7%94%B3%E8%AF%B7%E8%A1%A8.pdf",
+  "au2": "https://immi.homeaffairs.gov.au/help-support/applying-online-or-on-paper/online/apply-and-manage-your-application",
+  "au8": "https://immi.homeaffairs.gov.au/help-support/glossary?gid=65",
+  "nz": "https://www.immigration.govt.nz/assets/inz/documents/forms-and-guides/visitor-visa-online-application-guide-simplified-chinese.pdf",
+  "ca": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/portal-application-process.html",
+  "ca2": "https://www.canada.ca/en/immigration-refugees-citizenship/services/application/application-forms-guides/imm5257.html",
+  "x0": "https://www.rednote.com/zh/discovery/item/695748620000000022023cb3",
+  "x2": "https://www.rednote.com/zh/discovery/item/692739e00000000019025eb5",
+  "x4": "https://www.rednote.com/zh/discovery/item/69b7d291000000001f0000cc",
+  "x8": "https://www.rednote.com/discovery/item/6a506187000000001603deb2",
+  "us4b": "https://ceac.state.gov/GenNIV/Default.aspx",
+  "jpb": "https://www.chongqing.cn.emb-japan.go.jp/Japanese%20pages/ryouji/shinseisyo3.pdf",
+  "es3b": "https://web.blscn.cn/beijing/chinese/short_term_visa_tourism.php",
+  "nz3b": "https://www.immigration.govt.nz/assets/inz/documents/forms-and-guides/inz1027.pdf",
+  "esb": "https://www.exteriores.gob.es/DocumentosAuxiliaresSC/China/CANTON%20%28C%29/Visados-es/schengen-es-cn.pdf"
+}
+const chapters={}
+function panel(head,caption,tip,lines){
+ return {head,caption,tip,rows:lines.trim().split('\n').map(line=>line.split('|'))}
+}
+function dossier(c,portal,path,links,steps){
+ chapters[c]={portal,path,links,steps}
+}
+const commonID=panel('姓名与护照','拆开姓名，核对两种号码','以这次出行使用的护照资料页为准。按页面要求用拉丁字母填写，只有明确问本族文字时才改用中文。',`
+Surname / Family name|LIN|“林晓雨”这本示例护照上，姓为 LIN。复姓按护照姓氏栏完整录入，别自行拆成姓和名。
+Given name(s)|XIAOYU|名以护照上的拼写和顺序为准。不要把姓重复填在这里，也不要把拼音自行改成英文昵称。
+Date of birth|18 / 04 / 1994|这里演示日、月、年。先看日期框提示，若显示 YYYY/MM/DD，同一生日应录为 1994/04/18。
+Nationality / Place of birth|CHINA · SHANGHAI|国籍、出生国家和出生地是不同问题。按护照和字段层级选国家、省或城市，不用现居地覆盖出生地。
+Passport number|E••••••••|对照护照资料页的 Passport No.，逐位检查字母和数字。National ID 问中国身份证件号码。圆点只用于示意。
+Date of issue / Expiry|2025-06-12 → 2035-06-11|逐栏照抄签发日和到期日，不能根据护照年限推算。签发地、签发国和签发机关也要分别核对。`)
+const schengenID=panel('本人资料','从护照资料页定位各栏','字段编号以意大利驻华使馆公开统一表为例。不同语言、国家和更新版本可能重新编号，请优先核对字段含义。',`
+Surname · 姓|LIN|从护照姓氏栏抄写。出生时姓氏或曾用姓按题目要求说明，有更名经历要对照原证件。
+First name(s) · 名|XIAOYU|护照上的名完整填在这里。两字名不要只写一个字或自行缩写。
+Date / Place of birth|18-04-1994 · SHANGHAI|出生日期按表上格式录入。出生地按证件填，出生国、现国籍及出生时国籍按各自问题作答。
+National identity number|31••••••••••••••••|国家身份号码与旅行证件号分开。问身份证号时对应本人身份证，勿填预约编号。
+Travel document|Ordinary passport · E••••••••|普通护照持有人核准证件种类，抄护照号码、签发日、有效期和签发国。圆点是脱敏示意。
+Parent / Legal guardian|仅在监护栏适用时填写|未成年人是申请人，以上仍填孩子资料。监护人的姓名、电话、地址、国籍等填在监护人栏。`)
+const contact=panel('住址与职业','区分现住地址和任职单位','地址写到可以核实的位置。翻译可对照单位的英文抬头和酒店预订单，提交前核对城市、邮编和电话。',`
+Home address|Room 301, 8 Example Rd|按本人实际居所填门牌和房号，分栏时城市、省份和国家另填。通讯地址与居住地址不同则按页面分开写。
+City / Postcode|SHANGHAI · 200000|使用实际地址对应的邮编。此处仅演示格式。电话前缀若已单独选 +86，不要再把 +86 填一次。
+Residence outside country of nationality|No|示例为中国籍且住在中国。在外省工作并不等于居住在国籍国以外。境外居住按实际资格补居留资料。
+Current occupation|EMPLOYEE|按实际职业选最接近一项。学生、退休或自由职业按真实状态选择，不要为了匹配模板虚构雇主。
+Employer / School|Example Design Co., Ltd.|在职者核对单位名称、地址和电话，学生填学校资料。自雇按页面要求提供自己的经营信息。`)
+const pastVisas=panel('旧签证与指纹','查旧护照、签证贴纸和录指纹记录','有过签证、递交过申请、采集过指纹是三个问题。不要凭是否获签推断另两项。',`
+Previous visas|示例首次申请，未获过申根签|若问题限定“过去五年”等范围，就只查指定时间段。曾获签时按要求抄有效起止日和签证号。
+Fingerprints collected|No|示例从未为申根签证采集指纹。若曾录过，即使换了护照也要按真实经历回答。
+Date / Visa sticker number|如适用，按原记录|需要日期时查当次递交记录。问签证贴纸号码时不要填护照号或预约号。找不到记录请查看该题帮助或问中心。
+Final country entry permit|如适用，再填许可详情|若表格询问最终目的国入境许可，先判断是否另有需要许可的目的国。不要把本次正在申请的申根签当作已有许可。`)
+const stay=panel('住宿与费用','酒店、邀请人和出资人分开填','酒店提供住宿不等于酒店出资。若家人付钱，另外核对资助人的关系、承诺和资金证明。',`
+Accommodation / Hotel|Example Central Hotel|住酒店时按表中住宿选项抄预订名称。系统只能填一处时按该栏说明选酒店，完整行程用全程订单支持。
+Address / Phone|见酒店确认单|对应同一家住宿的街道、城市、邮编和电话。不要拿订房平台的客服地址代替酒店地址。
+Inviting person / Organisation|按实际邀请关系|受私人邀请时填邀请人资料，机构邀请按机构栏填。自助观光无邀请人时走酒店或其他住宿分支。
+Cost of travel and living|By the applicant|示例为本人自费。有第三方承担时按实际勾选本人或担保方，并说明谁付机票、住宿和生活费。
+Means of support|Credit card · Prepaid transport|按真实支付方式选择。已预订、到店付款的酒店不能当作已预付住宿。仅在确实预付时选预付项。`)
+const euroBooks=[
+ ['法国','France-Visas','在线填表 → 下载回执 → TLScontact 预约','France','Paris',[['fr5','法国签证网 · 开始申请'],['fr','官方中文图解 PDF'],['fr3','改错与常见问题'],['frgz','TLScontact · 预约中心']],'开始申请','先选居住地和递交城市，再填旅行证件及计划。在广州递交时，按广州中心说明选 Canton。','Country of residence|China|常住中国大陆选择中国。申请城市填实际打算交材料的中国城市，留意与 TLScontact 预约一致。','Short stay / Tourism|France · Tourism|本例在法国停留最久且只观光。若实际去参加会议、访友或前往法国海外属地，重新走向导判断。','Your plans → Your information|先核对项目，再录身份|登录账号，新建申请。目的地、证件类型、国籍和主要目的会影响后续问题及最终材料清单。','检查生成的姓名、递交城市和日期。完成确认后下载最终申请表及回执，按提示打印、签名，备齐个人材料清单。','转到中国 TLScontact 对应城市，按提示录入申请编号。若问 France-Visas 编号，查法签回执，勿填 TLS 的预约参考号。'],
+ ['德国','VIDEX 短期表','在线录入 → 打印含条码的申请 → VFS 预约','Germany','Berlin',[['de3','打开 VIDEX 短期表'],[22,'驻华使领馆 · 旅游须知'],['de4','德国领区'],['de3site','VFS · 递交中心']],'打开短期表','VIDEX 用于生成申请文件。拿到打印件后，仍需按受理要求正式递交。','Kurzfristiger Aufenthalt|Schengen · 短期停留|度假观光使用短期入口。检查页面标题，避免误入长期国家签证表。','Angaben zur Person|本人资料|先看是本人填写还是替他人填。替家人录入时，申请人资料属于该家人，协助人另按问题填写。','Reisedaten / Referenz|旅游 · 酒店|行程中的 Hauptreiseziel 是主要目的地，首次入境另填。Referenz 若出现酒店选项，按真实预订填。','完成检查并导出整套文件，保证条码清晰。若保存了可导入的数据文件，仅供续填使用。','按清单逐一核对签名处和附加声明。预约 VFS 的时间、地点与填写 VIDEX 分开办理。'],
+ ['意大利','申根统一申请表','核对领区 → 下载表格 → 签名并预约 IVAC','Italy','Rome',[['it','驻华使馆 · 中英意表 PDF'],['itMap','领区划分'],['it4','递交清单说明'],['itOffice','IVAC · 各地中心']],'选择领区表格','下面编号来自驻华使馆的示例版本。所属中心提供新表时优先用新表。','Schengen visa / Type C|Tourism|从所属领区的旅游栏目取短期表。国家长期签证 D 表不适用于本例。','For official use only|保留空白|右侧给受理机构记录编号、日期、审批等内容。填自己的栏位即可。','Applicant|每人一份|同行者分别填表，孩子也用自己护照资料。按上方表格链接核对签名和监护人要求。','核对示例表第 25–27 栏的目的地、首次入境和次数，第 30–32 栏的接待与出资信息。','按领区下载的版本核对日期、地点与所有签字处。变更多时重新生成清洁打印件，和 IVAC 预约确认一起携带。'],
+ ['西班牙','BLS 与申根申请表','选择领区 → 旅游表格 → 预约 BLS','Spain','Madrid',[['bls','进入 BLS 中国'],['es3b','北京 · 旅游表与清单'],['sf','上海 · 领区说明'],['sp3','成都 · 办理问答'],[27,'北京领事处 · 申根规则']],'选受理中心','每个 BLS 领区单独发布下载和打印要求。按本人可证明的居住情况核对领区。','Centro / Visa centre|示例为北京领区|先选受理区，再选具体交件中心。申请城市和你到访的西班牙城市是两项信息。','Visado Schengen|Turismo · 短期旅游|查看短期旅游签的申请表、材料清单与预约页面。核对表格语言要求。','Apellidos / Nombre|LIN / XIAOYU|前者是姓，后者是名。按当前表格的提示录入护照拼写，签名另填。','核查 País de destino principal（主要目的地）和 primera entrada（首次入境）。打印规格按所在中心当前说明执行。','在 BLS 核对类别、城市、申请人数和各自证件号。下载预约凭证，签证申请表仍要另外备齐。'],
+ ['瑞士','瑞士申根签证 · VFS','选择短期类别 → 在线填表 → 预约并打印','Switzerland','Zurich',[['ch3','VFS 中国 · 在线申请步骤'],['ch','瑞士驻华机构 · 办理渠道'],['ch4','瑞士移民局 · 多语种表格'],['ch2','查中心地址']],'进入预约流程','先看驻华机构对中国递交渠道的说明。语言对照表方便读题，在中国走 VFS 时按线上流程填表。','Visa category|Schengen C · Tourism|选短期观光，核对停留时长和主要目的地。不能因为在苏黎世转机就默认向瑞士申请。','Application form|在线填写|从 VFS 中国短期签证预约流程进入，依次填写申请人信息、旅行安排及出资信息。','Language|English|VFS 中国说明要求使用英语或瑞士官方语言。中文对照用于理解字段，按实际页面可选语言填写。','在预约流程内完成在线表格。逐人下载并打印，按要求签名，核对与护照签名一致。','核实预约确认、材料清单和个人信息处理同意书，按中心说明备齐。'],
+ ['荷兰','荷兰外交部在线门户','在线申请表 → 生成唯一编码 → TLScontact 预约','Netherlands','Amsterdam',[['nl','外交部 · 进入在线表'],[28,'中国申请和预约'],['28b','在华旅游材料清单'],['nl2','TLScontact · 中心选择']],'创建门户账户','建议用电脑或平板，荷兰政府提示手机不支持此表。先完成外交部表格，再转到 TLScontact。','Visa application form|Schengen visa|短期观光选申根表。不要误用机场过境或长期居留类入口。','Create account / Sign in|本人可访问的邮箱|注册或登录外交部在线门户，按邮件验证。记住登录方式，勿将账号密码发给同行人。','New application|每人一份|即使行程相同，也要核对每份申请的姓名和护照号。完成线上表格才会得到唯一编码。','下载线上完成的带唯一编码表格，打印后检查签名。编码缺失时先在门户重试，避免用空白旧表代替。','TLScontact 负责预约。为每位同行人分别约号，保存各自预约确认和申请表。']
+]
+
+
+// Shared Schengen fields use the same itinerary as the illustrated route.
+for(const [c,portal,flow,en,city,links,step,tip,a,b,d,finish,book] of euroBooks){
+ const first=c==='法国'?'Italy':'France'
+ const route=panel('行程与入境','从行程图读出三个不同答案','本例全程以旅游为目的。若不同国家的旅行目的不同，先核对哪国是主要目的地。伦敦等非申根城市若穿插在中间，要重新核算入境次数。',`
+Purpose of the journey|Tourism|以实际目的为准。若有补充说明栏，可按真实计划简述城市、日期和活动，例如 Sightseeing in ${city}。
+Main destination|${en}|这里停留 6 天，另一国停留 3 天。若同一栏还问其他目的地，再列 ${first}。只在同为旅游的前提下按停留时间判断。
+Member State of first entry|${first}|从中国抵达后首次接受申根入境检查的国家。转机时要核对在哪一站办理入境手续。
+Arrival / Departure|01 Jun → 09 Jun 2027|看首次进入和最终离开申根区的当地日期。6 月 1 日入境、9 日离境，两头都算，共 9 天。别用国内起飞和落地日代替。
+Number of entries|Single entry|全程只从申根区外进入一次。从 ${first} 到 ${en} 没有离开申根区。若先离区再返回，至少有第二次入境，需要相应的入境许可。`)
+ route.art=[(c==='法国'?'意大利':'法国')+'入境 · 3 天',c+'停留 · 6 天','离开申根区']
+ const end=panel('核对与预约','把申请表和预约凭证分别存好','一人一套材料。申请人、联系人、付款人可能不同。多人预约时逐人核对拼音、护照号、表格和时段。',`
+Review / Print|最终申请表|@F
+Appointment|预约确认|@B
+Date and signature|按表格指定位置签署|看清申请人、监护人和代填人各自的声明。有人代填也要让申请人核对全部内容。要求现场签署的栏目留到柜台。
+Check your file|申请表 + 清单 + 预约凭证|把每个人的材料分开，逐一核对出入境日期、住宿、保险和行程。资料有变先查该平台改错流程。`.replace('@F',finish).replace('@B',book))
+ const parts=[panel(step,'从正确的申请入口开始',tip,[a,b,d].join('\n')),schengenID,contact,...(c==='法国'?[pastVisas,route]:[route,pastVisas]),stay,end]
+ dossier(c,portal,flow,[...links,[0,'欧盟 · 受理国选择']],parts)
+}
+function diagram(head,caption,tip,art,lines){return {...panel(head,caption,tip,lines),art:art.split('→')}}
+dossier('美国','DS-160 · CEAC','选面谈地 → 保存表号 → 填表签署 → 另约面谈',
+ [['us4b','CEAC · 开始或找回 DS-160'],['us','国务院 · 字段与保存说明'],[19,'访客签证分类及材料'],['us6','驻华使领馆 · 面谈与预约']],[
+ diagram('开始与续填','把恢复申请用的信息先存好','示例按中国大陆递交、个人旅游填写。每个申请人都有独立申请。一般用英文回答，仅在要求本族文字等明确例外时用中文。','选地点→保存表号→续填 / 提交',`
+Location|CHINA, SHANGHAI|选择计划申请签证的使领馆所在地。这里问办签地点，与美国旅行第一站不同。
+Start an Application|首次新建|已有未完成的表格时，先用 Retrieve an Application 查找记录，避免反复开新表。
+Application ID|AA••••••••|按页面保存右上角的编号，自己保管安全问题和答案。不要把它们贴到公开的攻略或群聊。
+Save / Retrieve|分段保存|离开前点保存。若打算间隔超过 30 天再续填，先按国务院说明保存本地数据文件，注意使用私人设备。`),
+ commonID,
+ panel('身份与联系方式','拼音、中文姓名和联系方式各填各的','显示哪些问题取决于前面的选择。Does Not Apply 只用于确实不适用且页面提供该选项的情形。',`
+Full Name in Native Alphabet|林晓雨|按要求输入本人原文全名。拼音姓、名仍分别填在前面的 Surnames 和 Given Names。
+Other Names Used|按实际曾用名作答|有婚前姓、曾用名或题目涵盖的其他名字时，按提示逐项补录。
+Home / Mailing Address|SHANGHAI, CHINA|本人实际住址和收件地址分别核对，门牌、城市、邮编按页面分栏。电话和邮箱用本人实际使用的资料。
+Social Media|平台 + 账号标识|按页面时间范围列出符合定义的账号标识。核对个人主页的用户名，勿填写密码或验证码。
+Passport Book Number|查本页 Help|和护照资料页号码是两个问题。根据签发证件和页面帮助判断是否有对应簿册号，不确定时向签发机关核实。`),
+ panel('赴美计划','把预计行程与付款人对应起来','如果只有计划，按页面提供的预计日期和停留时间作答。不要为凑齐栏位编造已买机票、预订单或美国亲友。',`
+Purpose of Trip|临时访客 B 类 · 旅游|按实际出行目的选择相符的访客子类。纯观光对应 B-2 目的，如兼有商务，按官网核查 B-1/B-2。不能把工作会议隐去。
+Specific Travel Plans|示例尚未确定航班|依据是否已有具体安排选择分支。系统若问日期，按目前预计的抵达日和停留时长填写。
+Address Where You Will Stay|预计入住酒店的完整地址|核对街道、城市、州和 ZIP Code。住亲友家填实际居所，勿用签证中心地址。
+Person / Entity Paying|SELF|本人承担时选本人。若家人、单位承担，改走对应分支并补关系、地址和联系方式。`),
+ panel('同行与美国联系人','同路人、在美联系人和亲属分别核对','家人一起出行时，从每个人自己的视角作答。母亲的表里你是子女，你的表里她是母亲。',`
+Travel Companions|同行的母亲 · PARENT|按问题列出同行者姓名及与你的关系。问是否随组织或旅行团出行时，按实际出行方式选。
+Previous U.S. Travel|按历史记录|对照旧护照和历史签证，区分曾赴美、曾获签、曾被拒签。按实际追问补充时间、地点和解释。
+U.S. Point of Contact|真实联系人或相关机构|有联系人时填本人知晓的真实信息。没有私人联系人时查该栏帮助，按允许的组织或未知分支处理，别捏造姓名。
+Family Information|父母 / 在美亲属|依题目分别录入父母姓名、生日、是否在美国，以及相关亲属资料。亲属是否同行是另一件事。`),
+ panel('工作与背景','按真实履历逐段核实','问到收入时，先看币种和时间单位。拒签、逾期、违法等背景题必须逐题阅读，不能整页照选同一个答案。',`
+Primary Occupation|示例受雇工程师|按实际主要身份选择。学生写就读信息，退休者按当前状态作答，根据追问补以前的工作。
+Present Employer / School|Example Design Co., Ltd.|对照单位或学校英文名、地址、入职时间及电话。职责可以用简短英文概括具体工作。
+Monthly Income in Local Currency|示例 12000 CNY / 月|只有页面问本币月收入时才这样填。不能把年收入、银行余额或美元金额直接填入。
+Previous Employment / Education|按页面要求的时间段|核对任职、就读和旅行史的时间线。按页面给出的起止期限作答。
+Security and Background|逐题核对|如某题需要解释，准确写明事实和时间。读不懂时先看帮助或向官方求证。`),
+ diagram('照片与确认页','提交 DS-160 后还要单独预约','从家庭或团组选项复制过来的信息，也必须为每个人重新核对、签署并保存各自的确认页。','上传照片→电子签署→条码确认页',`
+Upload Photo|按系统检查结果处理|按当前规格上传。若照片未通过，按签证网站和确认页指示准备符合规格的纸质照片。
+Review / Sign and Submit|核对后由申请人签署|逐页检查资料和协助填表人信息。代填、未成年人等情况按国务院签字规则处理。
+Confirmation Page|保存并打印条码页|将含条码的确认页和面谈预约信分别存好。预约系统要 DS-160 编号时，对照本人本次确认页。
+Schedule appointment|另进驻华预约服务|核对申请人姓名、护照、条码、办理城市、缴费和返还方式。提交 DS-160 不会自动预约。`)
+])
+dossier('日本','赴日签证申请表','查辖区 → 问指定旅行社 → 逐栏填表 → 交回旅行社',
+ [[21,'驻华使馆 · 管辖地区与旅游签证'],['jpb','重庆领区 · 中文表样 PDF'],[2,'上海领区 · 旅游资料示例'],['jp','驻华使馆 · 签证问答']],[
+ diagram('先取表','先找指定旅行社，拿本领区当前表格','本例为中国大陆个人单次观光。下列中文字段参考驻重庆总领馆公开表样，表格版本、照片和签字要求要向所属领区指定旅行社确认。','确认领区→指定旅行社→领馆审理',`
+申请类型|个人旅游 · 单次|先向旅行社说明常住地、户籍、同行关系和日期。不要用入境申报或 Visit Japan Web 页面代替签证申请。
+申请表版本|按所属领区领取|问清电子录入或纸质、照片尺寸、是否双面、哪些栏目由旅行社核实以及谁需亲签。
+官方使用栏|留空|有“仅供官方使用”等标记的区域不填写。护照号码等资料只交给核验过的受理方。`),
+ commonID,
+ panel('证件与在职信息','签发地、签发机关和出生地分开抄','表格若同时列英文与中文姓名栏，分别照护照拼音与对应中文姓名录入。曾用名按表样填写。',`
+姓 / 名|LIN 林 · XIAOYU 晓雨|姓和名拆开，对应中英文栏。签名要按受理方要求另签。
+签发地点 / 签发机关|分别查看资料页|地点是签发地点，机关是签发单位。不要把户籍所在地或日本领馆写成护照签发机关。
+家庭地址 / 电话|本人现住址及常用电话|若表上要求列所有居所，按实际补充。和单位地址分开填。
+目前职位 / 工作单位|设计师 · 示例设计公司|按真实职业、单位名称、地址和电话核对。学生或退休状态按旅行社提供的表格说明处理。`),
+ diagram('航班与酒店','落地机场和最后住的城市可能不同','本例由上海飞东京，再到京都。按实际航班和旅行社核实后的预订填写。','上海→羽田机场→东京 / 京都',`
+赴日目的|观光旅游|只用于纯旅游。探亲、商务等按对应类别核实。
+预定在日逗留日期|2027/06/01 – 06/06|起止日按当地抵离日填，若另问时长，本例为 6 天。上次赴日时间单独查旧记录。
+入境口岸 / 航空公司|东京羽田机场 · 航司见订单|写本次进入日本的口岸。航空公司按实际航程核对，不写上海出发机场。
+拟入住酒店或友人|Example Tokyo Hotel|抄住宿方名称、地址和电话。多家酒店依旅行社指引填主栏，另备完整住宿安排。`),
+ panel('担保人与签名','看懂在日担保人和邀请人','担保、邀请、住宿可能由不同主体承担。旅行社组织的旅游申请，先让指定社确认相关栏位和附表。',`
+在日担保人|向指定社核对|不要因为某人给你出钱，就自动把他写成在日本担保的人。按真实担保安排填写。
+在日邀请人|按实际邀请情况|不存在私人邀请时，不要编一个日本朋友。若担保和邀请为同一人，按表格说明处理。
+过往记录与声明|逐题核实|照原题回答拒绝入境、违法等问题，需补充说明时提交真实附件。
+申请日期 / 签名|按指定社要求签署|交件前复核每页，另查信息处理同意书。领取签证或电子签发通知后核对姓名及护照号。`)
+])
+dossier('韩国','C-3-9 · 签证申请书','确认领区 → 下载表与同意文件 → 核对签名 → 递交',
+ [['kr','上海中心 · 申请书与填写模板'],['kr4','北京中心 · 中英韩表样 PDF'],[3,'上海总领馆 · 最新指南'],['kmap','韩国驻华 · 领区']],[
+ panel('签证与证件','先确认一般观光类别，再看表头指引','下面以北京中心公开表样的编号示范。语言、签字、附件以及栏位顺序请按本人所属领区的当前版本核对。',`
+1 · Personal details|LIN / XIAOYU|按护照英文姓和名分开填写。汉字姓名、生日、国籍、身份证号按各自栏位填，出生日期看 YYYY/MM/DD 提示。
+2 · Details of visa application|短期 · 一般观光 C-3-9|确认个人旅游适用资格，只有对应申请人填写的类别栏才填签证代码。官方使用区域保留空白。
+3 · Passport information|Ordinary · E••••••••|从这次出行的护照抄号码、签发地、签发和到期日，另持其他有效护照时按追问填写。`),
+ panel('住址与身份','把住址、紧急联系人和职业分开','紧急联系人是遇到突发状况时能联系到的人。核对问题要求的国家、关系及电话号码。',`
+4 · Contact information|常住地址 / 现居地址|按表格区分本国住址与现居地址，两者不同按提示另填。户籍地所属领区要单独判断。
+5 · Family details|按本人婚姻和家庭状况|出现配偶、子女问题时按本人情况回答。没有同行也不等于没有家属。
+6 · Education|最高已完成学历|按表中选项和真实毕业记录填写，别把计划就读的学校作为已取得学历。
+7 · Employment|Student · 示例大学|学生核对在读学校和电话，在职人员对照工作单位，按本人的经济材料类型核实。`),
+ panel('在韩行程','8.2 问天数，8.3 问日期','在韩国期间的联系方式、国内住址和紧急联系人是三套资料，不要全填自己的国内号码。',`
+8.1 · Purpose|Tourism|按真实目的选观光。探亲、商务等不同目的先核对签证类型。
+8.2 / 8.3 · Stay / Entry|5 days · 2027/06/01|计划 6 月 1 日到、5 日离开，停留栏写时长，入境栏写到达日期。
+8.4 / 8.5 · Address / Contact|Example Seoul Hotel|对照住宿订单填完整在韩地址和真实联系电话。
+8.6 / 8.7 · Travel history|依题目回溯记录|分清访韩记录和其他国家的旅行记录，按指定年限查旧护照并核对目的。`),
+ diagram('家属与邀请','同行朋友是否算偕行家属？','示例为和母亲、朋友同行，在韩没有亲属。下面家庭范围依北京表样说明，填写前再看本人的表格注释。','母亲同行→填写家属→朋友另核',`
+8.8 · Family staying in Korea|No|只回答是否有表内定义的家人在韩国。不能因为母亲这次会同行就把她写成已在韩居住。
+8.9 · Family travelling with you|Yes · Mother|按表内范围列同行家人，如配偶、子女、父母、兄弟姐妹。普通朋友不作为亲属申报。
+9 · Invitation|按实际邀请关系|住酒店且无人邀请时不虚构邀请人。确有邀请则核对姓名、关系、地址和联系电话。`),
+ panel('预算与签字','先核对费用栏币种，再填付款人','以下数字只是展示币种和字段关系，绝非建议余额或获签门槛。',`
+10.1 · Estimated travel costs|USD 650|本表样按美元问在韩期间的预计费用。先合计住宿、交通及日常支出，再按所用表格币种换算。
+10.2 · Who will pay|LIN XIAOYU · Self|自费写本人，其他人支付则补付款人姓名、关系、负担内容和联系方式。不要填银行名称。
+Assistance with this form|按实际协助情况|有人帮助填写时，按问题说明协助人身份、关系及联系方式。
+Declaration|日期 + 签名|核对申请书末尾和个人信息同意文件的签名处。儿童按当前表格的监护签署规则办理。`)
+])
+
+
+fieldSources.caNew='https://www.canada.ca/en/immigration-refugees-citizenship/services/application/online-account.html'
+fieldSources.de3site=sites.de3
+fieldSources.itOffice=sites.it
+const workPanel=panel('工作与家庭','按申请人自己的经历回答','每个人从自己的视角作答。未成年人由家长协助时，职业、学校和出生信息都属于孩子，监护或代填资料另录。',`
+Employment status|Employed|按实际选择受雇、自雇、学生、无业或退休。有分支要求写上一段职业时再补，不能用当前状态覆盖过去的工作。
+Employer / School|Example Design Co., Ltd.|核对名称、地址、电话、起止年月及职位。学校名称与在读证明一致。按题目要求覆盖指定时间段。
+Marital status / Partner|如实选择|婚姻状态、伴侣关系和是否同行是不同问题。按官网定义判断，出现配偶资料栏时核对姓名和生日。
+Children / Dependants|依题目范围回答|逐一检查是否还要列不同行的子女、受抚养人或其他亲属。不能直接把同一订单里的所有人都列成家属。`)
+const background=panel('旅行史与声明','先读清时间范围和所指国家','如有不利记录，如实申报并按要求解释。以下是核对问题的方法，不能用示例替代真实答案。',`
+Travel history|日期 · 国家 · 目的|按题目给定年限，从旧护照和出入境记录还原每次旅行。有的题只问目的地本国，有的题问其他地区。
+Visa history|获签 / 拒签 / 拒绝入境|读清是否涵盖其他国家或任何时期。获签后没出行与实际入境也不同。需要说明时按决定信填写时间及结果。
+Health / Character|按出现的题目逐项回答|先看限定期间、行为和对象，再核对自己的记录。需要体检、说明或证明时按清单和来信处理。
+Help with this application|本人或实际协助人|亲友代填和正式委托代理可能触发不同问题。按题意说明协助者身份、关系和授权范围。`)
+dossier('澳大利亚','ImmiAccount · Visitor 600','选择境外旅游细类 → 逐人建申请 → 上传并缴费',
+ [[14,'内政部 · Tourist stream 入口'],[4,'驻华使馆 · 团队评审'],['au2','ImmiAccount · 申请管理'],['au','按人上传文件'],['au8','家庭成员定义']],[
+ diagram('新建申请','在中国办理个人观光，先看细类','本例申请人在中国大陆。若你已在澳大利亚、参加指定团队或有其他访问目的，请先重新判断适用类别。','ImmiAccount→Visitor 600→Tourist stream',`
+New application|Visitor · 600|从内政部境外旅游细类页面点 Apply，进入 ImmiAccount。用本人可收取通知的邮箱注册或登录，完成验证。
+Current location|CHINA|回答申请人实际所在地。若问在该地的法律身份，本例为中国公民居住在中国，按页面选公民身份。
+Stream|Tourist stream|确认申请目的为短期度假观光，核对境外申请的说明。商务活动和担保类另选适用细类。
+Purpose of stay|Holiday in Australia|用简短真实的目的及城市安排说明计划，重要日期有具体活动才补充，不杜撰已付款项目。`),
+ commonID,
+ diagram('同行人与家庭','同一组递交，每个人都有自己的申请','夫妻带一个孩子旅行的示例。组号只用来关联，不替代任何人的表格。朋友可同行，但未必属于表格定义的家庭成员。','旅客 A→关联同组→旅客 B、C 各自提交',`
+Group processing|Family · 示例同组|按实际关系选组别。若新建组，保留组标识，其他人按提示选择同一组。每人都需完成自己的申请。
+Travelling companions|Spouse + Child|从主申请人视角列一起出行的人。切换到孩子的申请时，相应关系改为父母。按页面要求录姓名和生日。
+Non-accompanying family unit|按实际情况核对|若问未同行家庭成员，先打开该题对 family unit 的定义。不要把全部户口簿成员或所有同游朋友照抄进去。
+Children under 18|按实际监护安排|核实孩子和谁同行、谁有监护权。只有部分监护人同行时，按个人清单查同意文件。`),
+ panel('停留与资金','计划停留时长和签证有效期分开看','个人旅游按本次可解释的计划填写。是否需要多次出入境取决于真实路线。',`
+Proposed dates|02 Jun – 10 Jun 2027|填预计抵达和离开澳大利亚的日子。若问题要求计划最长停留时间，按实际时长选择匹配范围。
+Multiple entries|本例只入境一次|若行程为先澳后新、再回澳，要把再次进入澳大利亚的计划考虑进去。
+Funding / Financial support|Self-funded|本人出资说明可支配资金和来源。父母或他人资助则按实际说明关系、承担项目并备相应证明。
+Contact / Correspondence|申请人可查看的邮箱|核对通知发送对象。有人协助填表，不一定意味着授权对方接收全部官方来信。`),
+ workPanel,background,
+ panel('附件与递交','先选对应的人，再选文件类别','上传前自行保留清晰副本。非英文文件按规则同时备原文和英文译文，文件大小和格式看实时提示。',`
+Attach documents|选本人 → 选类别|找到对应申请人和证件类型，再选本地文件。按提示完成 Attach，核查文件已列在正确人的正确栏目。
+Description|Passport – bio page|文件名和描述写清内容。流水标出所覆盖月份，译文标注 English translation，避免把父母资料误传成孩子护照。
+Review / Submit|逐份检查后支付|复核每人的护照、表格和声明，按界面提交并缴费。不要把保存草稿或创建同组当作完成。
+Reference / Messages|记录编号及收据|保存页面生成的申请识别码或 TRN。登录账户核查状态，收到补件信后再按要求上传并完成确认。`)
+])
+dossier('新西兰','Immigration Online · Visitor Visa','创建申请 → 选择家属 → 补充表与证据 → 付款',
+ [[17,'移民局 · 访问签证申请'],[5,'中国公民专页'],['nz','官方中文截图教程 PDF'],['nz3b','INZ 1027 补充表 PDF'],['nzpost','护照原件核验']],[
+ diagram('开始与添加家属','先确定谁能放进同一份申请','中文图解取自移民局公开教程，实时登录界面可能调整。若从澳大利亚出发，请先核验是否适用 NZeTA 特别安排。','My visas→Apply for a visa→Visitor',`
+Sign in|按移民局当前入口登录|从 Visitor Visa 点在线申请，依页面提示创建或使用账户。按申请人实际情况确认其是否在新西兰境外。
+Visa type|Visitor|本例为从中国赴新西兰短期旅游。根据屏幕提问填写实际目的及提交时所在地区。
+Additional applicants|伴侣及符合条件的子女|符合移民局定义的伴侣、19 岁或以下的受抚养子女可考虑一并申请。父母或朋友不能仅凭同行关系加入这一家庭分支。
+Continue|为每位成员补齐资料|核对名单，逐人完成身份、护照、照片和相应声明。不要漏掉同一申请下的其他申请人。`),
+ commonID,
+ panel('住址与行程','把实际居住地、旅行日期和资金安排对齐','普通家庭资助与移民局正式的 Sponsorship 有不同要求，不能只因父母出钱就随意选官方担保。',`
+Address / Country|CHINA · SHANGHAI|按提交时的实际居住地填现住址、电话和可接收通知的邮箱。上传照片后检查系统是否确认。
+Intended arrival / departure|01 Jun – 08 Jun 2027|使用预计抵离新西兰的当地日期。若问是否多次进入，按是否离开后再返回判断。
+Funds / Sponsor|个人储蓄支付|核对旅费、住宿和离境交通的资金证据。若走正式担保分支，确认担保资格、表格和提交方式。
+Contacts in New Zealand|按实际在新联系人|有在新亲友时按要求逐项填写。若问题只问亲友等联系人，不要为了填满而虚构当地联系人。`),
+ workPanel,background,
+ panel('INZ 1027','补充表会问到不同行的家人','按中国公民专页，在中国大陆申请需核对这份补充表。随主申请一并申请的 17 岁及以上成员也适用。表格用英文填写。',`
+Full name|LIN XIAOYU|按表格说明标出姓氏下划线，核对身份证号码等身份资料。不要把中文姓名直接填进要求英文的空格。
+Current work|按实际工作记录|退休或当前无工作时，表中要求上一份有薪工作的，按真实经历提供。没有相应经历时先查填表指引。
+Family details|Parents · Partner · Children|按要求填写父母、伴侣和子女的资料，即使这次不同行也要核对。姓名、关系和出生日期须与主表一致。
+Purpose / Declaration|按实际访问目的及签名栏|核对表格版本、签字人和日期。把完整表格作为该申请人的附件提交，不能只在主申请表里写姓名。`),
+ panel('上传与付款','检查每位成员的状态，再提交','上传后按申请系统显示的个人文件清单复核。收到护照核验通知时才按指定方式送原件。',`
+Passport scan|资料页含底部机读区|保留整个资料页，按要求选 PDF，避免反光裁边。系统识别的信息也要逐位复查。
+Supporting documents|原文 + 英文翻译|以当前清单为准。中文截图教程可能较旧，翻译认证要求请核对移民局最新规定。
+Review / Declaration|逐人检查|按提示确认附加申请人各自声明和所需文件。缺项时回到对应成员修正。
+Pay & submit|保存确认信息|确认支付成功并核对完成页和账户消息，记录申请编号，留意补件和护照核验时限。`)
+])
+fieldSources.nzpost='https://www.immigration.govt.nz/process-to-apply/applying-for-a-visa/applying-online/providing-your-passport-for-an-online-application/'
+dossier('英国','UKVI · Standard Visitor','逐人网申 → 核对费用 → 上传材料并约中心 → 查 eVisa',
+ [[6,'GOV.UK · 在线填表'],[15,'支持文件与翻译'],['uk','英国签证中心 · 查地点']],[
+ diagram('开始与登录','先为每个人建独立申请','家庭成员也要各自申请、支付并按要求到场。若替孩子填表，申请人仍是孩子。','Standard Visitor→Online application→预约中心',`
+Visa type|Standard Visitor|短期观光从英国政府 Standard Visitor 入口开始。英国与申根签证分别办理。
+Applying from|China|按真实申请地点填，核对可前往的生物信息采集中心。旅行目的地是英国，递交地点可能在中国。
+Email / Return to application|本人可控邮箱|保存登录或继续填写的链接和申请编号。注意识别邮件域名，链接和验证码不要转发。
+Duration|按本次旅行需要|问签证期限时核对申请类别及费用。问这趟待多久时按预计抵离日期填写。`),
+ commonID,
+ panel('住址与家人','把现在住多久和家庭情况分别回答','英文 home address 指现住地址。若页面继续追问之前地址，按时间段往前回填。',`
+Current address|Room 301, 8 Example Rd|填真实住址。另有通讯地址才分开填。居住多久从本人实际入住起算。
+Time at this address|2 years · 3 months|按题目要求的年、月单位填写，不用房子的购买时间或户籍登记时间替代。
+Parents / Partner|核对姓名及生日|按已知信息填父母、伴侣资料。确实不详时用系统提供的相应选项，不编造生日。
+Family in the UK|按题目定义核实|问在英亲属时核对其资料。不要因为对方不承担本次费用而遗漏适用的亲属问题。`),
+ diagram('收入与旅费','先看单位，再看谁实际支付','本例仅演示 1,600 英镑的行程如何拆分。金额没有推荐值。年收入、每月支出、可动用储蓄及本次预算分别计算。','总费用 £1,600→本人 £1,000→家人 £600',`
+Income|示例 CNY 144000 / 年|看清系统要求的是税后或税前、按月或按年，以及币种。若问全年所得，就按全年真实收入统计。
+Monthly spending|示例 CNY 6000 / 月|若问日常月支出，按本人生活费用核算。不能把本次出行花费或银行余额当作日常支出。
+Trip cost / Personal spend|£1,600 总额 · £1,000 自付|若问整趟旅行成本填总预算，若问本人将花多少，填本人承担部分。同一笔预付机票不要重复计算。
+Who else is paying?|家人 £600|说明资助者是谁、关系、原因及支付内容。备资助证明并核对资金来源，回答与自付金额一致。`),
+ panel('行程与记录','按到达英国和离开英国的日期核对','若英法连游，英方行程按英国境内的实际安排填写，别直接照搬整个欧洲行程的起止日期。',`
+Main reason for visit|Holiday / Tourism|真实说明为何到访和主要活动。自由行可简述计划去的城市及景点，避免照搬不符合自己行程的段落。
+Dates / Where you will stay|London · 5 nights|按当地抵离日期填写，按要求补住宿名称、地址和日期。未确认住宿时如实选择相应分支。
+Travel history|按页面指定区间|先备近 10 年旅行资料，再逐题区分英国和其他地区，以及只问最近几次的题目。不要漏掉另一册护照上的记录。
+Immigration history|按真实经历回答|签证拒签、出入境问题等按题目覆盖范围说明。用通知和旧护照核实日期。`),
+ panel('提交与预约','分开保存申请、付款和预约记录','先确认每个人的资料和声明，再付款转预约。线上上传和到中心扫描按你实际选用的服务准备。',`
+Check your answers|先改错再确认|核对签证类型、英文姓名、护照号、旅行日期、各项币种和出资说明。下载系统给出的文件清单。
+Payment / Reference|保留编号与收据|记录每人的申请参考号，如页面标为 GWF 就用该号码，预约平台问哪种编号就填对应那种。
+Visa Application Centre|选中心、日期和时间|跳转签证中心平台，核对预约人及上传状态，备预约信和护照。不要将付款成功视作已完成预约。
+Decision / eVisa|按决定邮件关联账户|获批后按通知使用 UKVI 账户查看电子签证，检查当前护照是否关联正确。`)
+])
+dossier('加拿大','IRCC Portal · Visitor Visa','选择适用门户 → 填问卷 → 上传并支付 → 查账户来信',
+ [[7,'IRCC · 选择申请方式'],['ca','标准 IRCC Portal'],['caNew','新版入口资格'],['ca2','IMM 5257 · 官方逐项解释'],[18,'递交与后续通知']],[
+ panel('选择门户','先看自己符合哪个入口','在线问卷与 IMM 5257 表格的版面和顺序可能不同。下文用官方 IMM 5257 指南解释同名字段，只有个人清单要求时才另交 PDF。',`
+Reason for travel|Visit as a tourist|按实际目的选择旅游，再跟随官方问题进入对应申请通道。短期游客要和长期学习、工作类别区分。
+IRCC Portal – New version|先查资格|新版面向满足条件的人，例如已满 18 岁、从未向 IRCC 申请过、单独申请且没有代理人。条件不符时按官方引导用适用门户。
+Get invite code|标准门户首次注册|在需要邀请码的门户按提示获取，验证邮箱并创建账户。这里的 code 用于注册，与加拿大亲友邀请函无关。
+Sign in|已有账户从原入口继续|记录使用的门户，回到同一处继续申请或查看消息。网申账户和 VFS 录指纹预约服务不同。`),
+ commonID,
+ panel('UCI 与居住史','UCI、护照号、申请号不能互换','本例是首次向 IRCC 申请。若你办过加拿大签证或许可，先在旧来信或文件中查找 UCI。',`
+UCI / Client ID|首次申请尚无 UCI|按 IMM 5257 官方说明，不知道 UCI 可留空。在线问卷若问是否已有 UCI 则据实选择，不能随便编一个号码。
+Visa requested|Visitor visa|根据计划选择访客签证。核对是不是仅经加拿大转机，若只是过境则另查资格。
+Citizenship / Residence|CHINA · Citizen|区分国籍、当前居住国和提交申请的国家。按实际身份、居住时间和页面追问补全。
+Previous residence|按题目指定条件回溯|例如 IMM 5257 问过去 5 年内在其他国家或地区居住超过 6 个月的经历。短期旅游另看旅行记录问题。`),
+ panel('访加详情','可用于旅行的资金不等于行程报价','以下展示 IMM 5257 的常见问法。网申若出现另一币种或不同问法，以当前字段为准。',`
+Purpose of my visit|Tourism|按实际目的选择。自由行按行程简述活动，探亲或商务不要套用旅游示例。
+From / To|2027-06-03 → 2027-06-12|用预计在加拿大的起止日期，和实际航班、酒店、请假天数相互核对。
+Funds available for my stay|CAD 3000|按要求填写逗留期间实际可支配的金额，表样要求加元。示例不是最低门槛，也不是照抄人民币余额。
+Person or institution to visit|据实际到访对象填写|有人邀请时填真实姓名、关系和地址。无特定接待人时查题目提示，不要虚构亲友或机构。`),
+ workPanel,background,
+ diagram('提交与后续信件','收到哪封信，就做哪一步','采集指示信和护照递交通知用途不同。录完生物信息不代表已获签。','网申收据→采集指示信（如需）→送护照通知（如需）',`
+Upload documents|按个人清单上传|逐人检查护照、财务、行程和适用表格。若要求 PDF 表格，按对应下载页的校验、签署及上传方式完成。
+Declaration / Fees|核对后提交并支付|保留缴费凭证，检查账户状态和提交确认。申请编号与客户识别号 UCI 分开存放。
+Biometric instruction letter|采集指示信|收到后按期限约 VFS。带指定证件和指示信到场。无需采集者按本人账户的通知走。
+Passport request|收到后再送护照|核对收件中心、送件材料和费用。邮寄时留存单号并追踪退回，不要仅凭采集信寄出护照。`)
+])
+dossier('中国护照','移民局 12367 · 普通护照','查办证点 → 选业务 → 填申请 → 核对取证方式',
+ [['passport4','国家移民管理局政务平台'],['passport','普通护照签发指南']],[
+ panel('预约与业务','先按已有护照的情况选业务','中国公民办理护照走公安出入境服务。预约只确定办证安排，前往目的地的签证另办。',`
+中国公民服务|出入境证件预约申请|进入政务服务平台或“移民局12367”小程序。按提示验证本人身份，先查现居地可办理普通护照的机构。
+证件类型|普通护照|本例是因私赴国外旅游。申请表按平台“办事指引”中的中国公民出入境栏目或当地受理机关提供版本取用。
+申请类别|首次申领 / 换发 / 补发|从未持有、原证到期或原证遗失等情况分别判断。以系统选项及服务指南对换补发的定义为准。
+办证地点与时间|选区县、受理大厅和时段|确认该点可办所选业务，保存预约凭证，按预约通知准备证件及照片。`),
+ panel('本人资料','把申请人、监护人和联系人区分开','按当地表格和窗口提示填写。未满 16 周岁的申请人另核监护证明、陪同及委托要求。',`
+姓名 / 身份证号码|按本人有效身份证件|未成年人办理时填写孩子本人的资料，监护人另填。姓名中有多音字或换发需核对拼音时，确认后再签名。
+户籍地 / 现住址|分栏填写|户籍按登记资料，现住址填实际居所。联系电话用能及时收到补件、取证通知的号码。
+申请事由 / 原证信息|实际为旅游则填旅游|按真实出行事由填。换发按要求携带原护照并核对原证号，遗失等情况如实说明。`),
+ diagram('签署与取证','现场核验后再确认交付方式','按当地通知到场，需当面签字或采集信息时由窗口引导。离开前核对姓名拼写和办证回执。','查验→受理回执→自取或寄送',`
+签名与采集|按窗口指引|按要求核验身份、采集指纹并签名。工作人员填写栏留空。
+领取方式|大厅领取或可选快递|选寄送时核对收件人、联系电话、区县和详细地址。若自取，确认取证地点及需要携带的凭证。
+办证进度查询|保管回执|按平台提示核对进度。新证到手先检查姓名、拼音、号码和有效期，再用有效证件信息办外国签证。`)
+])
+const community={
+ 美国:['x0','填好 DS-160 后，为什么还没有面谈时间？','这篇笔记讲的是在日本申请美签。可借鉴分开保管确认页与预约信的做法。在中国办理，按驻华使领馆的入口约面谈。'],
+ 意大利:['x2','第二次申请就能拿到多次入境吗？','这位旅客再次申请仍获单次。申请次数栏写真实行程需要，最终允许次数看签证贴纸。不能据个案改变受理国。'],
+ 韩国:['x4','到中心取了号再填表，来得及吗？','杭州办签经历提醒，申请表和同意文件都要预留检查时间。出门前按所属中心清单检查每份签名，不依赖现场补打。'],
+ 澳大利亚:['x8','建好 Group 后，只要提交一张表吗？','这篇自助申请笔记建议分段保存。澳方驻华使馆也明确，组内每人都要分别提交。文中的办理时长不能预测你的审理时间。']
+}
+
+
+// Country-specific fields that differ from the shared Schengen form.
+fieldSources.frTLS='https://visas-fr.tlscontact.com/en-us/country/cn/vac/cnCAN2fr/application-process'
+chapters.法国.links.push(['frTLS','广州中心 · 账户和预约步骤'])
+chapters.法国.steps[4].rows.push(['Number of stays planned in France','1 次','若另问未来一年计划去法国几次，按实际计划填写。本例仅这一次赴法，法国境内住几家酒店不影响这个答案。'])
+chapters.法国.steps.push(diagram('TLScontact 预约','把法签网的申请对应到每一位预约人','预约名额和团体办理规则以所选中心为准。收到邮件后，核对中心城市、到场日期、时段、申请人名单及需签署的同意文件。','法签网回执→激活账户→预约确认',`
+Visa application centre|广州示例 · Canton|按实际递交城市选择中心。广州中心要求在 France-Visas 选择 Canton。别把目的地巴黎填成中国递交城市。
+Create account / Activate|常用邮箱|在 TLScontact 创建个人账户，打开邮件里的激活链接。已注册可按页面提示登录。法签网的提交回执和中心预约确认要分别保存。
+Applicant details|LIN / XIAOYU|按护照和法签申请表核对姓名、证件号和出生日期。若要求申请参考号，从对应人的法签回执查找。多人同行要逐人录入。
+Appointment confirmation|保存确认单|选可用时段后核查预约是否已确认。按中心通知打印，带齐最终申请表、法签回执、预约凭证、同意文件及个人清单材料。`))
+chapters.德国.steps.splice(1,0,panel('VIDEX 德文对照','看懂德文分区和日期格式','切换语言后也要重新核对日期顺序。以下示例与行程图一致，从法国进入申根区，德国为主要目的地。',`
+Familienname / Vorname(n)|LIN / XIAOYU|分别填护照上的姓和名。Nachname bei der Geburt 问出生时姓氏，按更名情况及表格指引填写。
+Geburtsdatum (TT.MM.JJJJ)|18.04.1994|前两位是日，中间两位是月，最后四位是年。Geburtsort 问出生地，Geburtsland 问出生国家。
+Kontaktdaten / Unterlagen|联系资料 / 证件|现住址、电话和邮箱在联系资料内核对。证件部分查护照种类、号码与有效期。
+Mitgliedstaat der ersten Einreise|Frankreich|本例先在法国办理申根入境，再前往德国。这一项按实际首次入境国选择。
+Hauptreiseziel(e)|Deutschland|本例德国停留时间长。Anzahl der beantragten Einreisen 单独问所申请的入境次数，跨申根成员国旅行不一定涉及再次入境。
+Referenz / Kostenübernahme|酒店 / 本人支付|前者按实际住宿或邀请关系选择，后者回答谁付费及支付方式。若家人出资，需要按实际付款安排改选。`))
+
+// Each reference points at the relevant PDF page. Do not mutate shared panels.
+const originals={
+ 法国:['fr',[2,4,6,7,8,10,12],'法签网中文图解'],
+ 新西兰:['nz',[5,9,13,19,18,0,22],'移民局中文图解'],
+ 意大利:['it',[1,1,2,2,2,3,4],'使馆表样'],
+ 日本:['jpb',[1,1,1,1,2],'重庆领区表样'],
+ 韩国:['kr4',[1,2,3,4,4],'北京中心表样']
+}
+for(const [country,[key,pages,title]] of Object.entries(originals)){
+ pages.forEach((page,i)=>{
+  if(page)chapters[country].steps[i]={...chapters[country].steps[i],original:[fieldSources[key]+'#page='+page,title+' · 第 '+page+' 页']}
+ })
+}
+chapters.新西兰.steps[5].original=['nz3b','打开 INZ 1027 补充表']
+chapters.法国.steps[7].original=['frTLS','广州中心预约说明']
+
+// END FORM LIBRARY
+
+// Illustrated walkthrough. URLs carry a destination and a topic only.
+const fieldNames=[...countryList,'中国护照']
+const fieldCode=c=>c==='中国护照'?'Passport':encodeURIComponent(rowFor(c)[2])
+const fieldFlag=c=>c==='中国护照'?'🇨🇳':flag(c)
+const fieldURL=key=>fieldSources[key]||sites[key]||urls[key]||key
+const fieldLink=([key,title],cls='')=>href(fieldURL(key),title,cls)
+const formIcon=`<svg viewBox="0 0 56 56" width="52" height="52" aria-hidden="true"><rect x="9" y="8" width="32" height="40" rx="5" fill="#98bcff" transform="rotate(-14 25 28)"/><rect x="13" y="6" width="32" height="41" rx="4" fill="white" stroke="#2451bd" stroke-width="1.6"/><path d="M19 14h12M19 22h19M19 27h15M19 32h8" fill="none" stroke="#5781d4" stroke-width="2.6" stroke-linecap="round"/><path d="M32 35L46 21l5 5-14 14-7 2z" fill="#ffbb51" stroke="#82562f" stroke-width="1.2"/><path d="M44 24l5 5M32 35l5 5" stroke="#82562f"/></svg>`
+let formCountry='法国',topic=0,returnPage=null
+const formCTAs=(c,from='guide')=>{
+ const d=chapters[c]
+ return '<button class="formOpen noprint" data-book="'+c+'" data-origin="'+from+'">'+formIcon+'<span><b>'+c+' · 官网填表图解</b><small>'+d.portal+'　/　'+d.steps.length+' 个主题</small></span><em>查看示例 →</em></button>'
+}
+function openBook(c,n=0,origin){
+ if(origin)returnPage={origin,top:window.scrollY,c}
+ location.hash='forms/'+fieldCode(c)+'/'+(n+1)
+}
+function fieldContext(c){
+ if(returnPage?.origin!=='plan'||returnPage.c!==c||!output||$('#result').hidden)return ''
+ const job=output.jobs[picked]
+ if(!job||job.c!==c||job.p.foreign)return ''
+ const p=job.p,trip=output.trip.map(t=>t.country+(t.days?' '+t.days+' 天':'')).join(' → ')
+ const tips=[p.role===3?'以孩子为申请人，家长信息填在监护或协助栏。':p.role===2?'在读情况对照学校证明填写。':p.role===4?'退休前的工作只在询问旧履历时填写。':'',p.sponsor?'有人出资，核对付款人关系与承担项目。':'',schengen.includes(c)?'申根受理国按规划为'+c+'。首次入境请按实际过关点确认。':'']
+ return '<div class="ownTrip"><b>这次行程 · 旅客 '+(job.i+1)+'</b>　'+esc(trip)+'<br>'+esc(where(p))+'。'+tips.join('')+'下图仅演示字段含义。</div>'
+}
+
+function formRoute(){
+ const [,code,num]=location.hash.slice(1).split('/')
+ formCountry=fieldNames.find(c=>fieldCode(c)===code)||'法国'
+ topic=Math.min(chapters[formCountry].steps.length-1,Math.max(0,parseInt(num,10)-1||0))
+ if(formCountry!=='中国护照')current=countryList.indexOf(formCountry)
+ paintBook()
+}
+function sourceList(d){
+ return '<div class="refs"><h3>对应官网与表格</h3><div>'+d.links.map(v=>fieldLink(v)).join('')+'</div></div>'
+}
+function fieldSearch(term){
+ const q=term.trim().toLowerCase(),box=$('#fieldResults')
+ box.hidden=!q
+ if(!q){box.innerHTML='';return}
+ const results=[]
+ for(const c of [formCountry,...fieldNames.filter(v=>v!==formCountry)]){
+  const d=chapters[c]
+  d.steps.forEach((p,j)=>{
+   const idx=p.rows.findIndex(row=>row.join(' ').toLowerCase().includes(q))
+   if(idx<0&&![p.head,p.caption,p.tip,...(j?[]:[c,d.portal])].join(' ').toLowerCase().includes(q))return
+   const small=idx<0?p.caption:p.rows[idx][0]
+   results.push('<button data-found="'+c+'" data-topic="'+j+'" data-focus="'+Math.max(0,idx)+'"><b>'+fieldFlag(c)+' '+c+' · '+p.head+'</b><span>'+esc(small)+'</span></button>')
+  })
+ }
+ box.innerHTML=results.join('')||'<div class="empty">没有找到，试试“护照号”“费用”或 “Surname”。</div>'
+}
+function paintedPanel(p,c,i,printing=false){
+ const d=chapters[c],pres=String(i+1).padStart(2,'0')
+ const art=p.art?'<div class="journey">'+p.art.map(t=>'<span>'+esc(t)+'</span>').join('<i aria-hidden="true">→</i>')+'</div>':''
+ const rows=p.rows.map(([title,value,note],j)=>{
+  const n='<i>'+(j+1)+'</i>'
+  if(printing)return '<div class="paperRow"><b>'+n+esc(title)+'</b><span>'+esc(value)+'</span><p>'+esc(note)+'</p></div>'
+  return '<button class="sampleLine" data-line="'+j+'" aria-pressed="'+(j===0)+'">'+n+'<span><small>'+esc(title)+'</small><strong>'+esc(value)+'</strong></span></button>'
+ }).join('')
+ const notes=p.rows.map(([title,value,desc],j)=>'<div class="why'+(j===0?' lit':'')+'" data-why="'+j+'"><i>'+(j+1)+'</i><div><b>'+esc(title)+'</b><p>'+esc(desc)+'</p></div></div>').join('')
+ const original=!printing&&p.original?fieldLink(p.original,'pdfLink'):''
+ const intro='<div class="panelTitle"><div class="formKicker">第 '+pres+' 部分　/　'+p.head+'</div>'+original+'</div><h2>'+esc(p.caption)+'</h2>'+art
+ const info='<div class="attention"><b>核对提醒</b>'+esc(p.tip)+'</div>'
+ if(printing)return '<div class="printedPart">'+intro+rows+info+'</div>'
+ const diagram='<div class="sheetDemo"><div class="demoTitle"><span><em></em><em></em><em></em></span>填写示意 · 虚构资料</div><div class="paper"><div class="formStamp"><b>'+esc(d.portal)+'</b><small>示例 '+pres+'</small></div>'+rows+'</div><div class="demoHint">点击示例字段，定位同编号的中文说明</div></div>'
+ return '<div class="fieldPanel">'+intro+'<div class="demoGrid">'+diagram+'<div class="whyList">'+notes+'</div></div>'+info+'</div>'
+}
+function paintBook(){
+ const c=formCountry,d=chapters[c],steps=d.steps,p=steps[topic]
+ document.title=c+'填表图解 · '+p.head+' | 签前准备'
+ const fromPlan=returnPage?.origin==='plan'
+ const aside=steps.map((s,j)=>'<button data-topic="'+j+'" '+(j===topic?'aria-current="step"':'')+'><span>'+String(j+1).padStart(2,'0')+'</span>'+s.head+'</button>').join('')
+ const top='<div class="bookTools"><button id="backToGuide">← '+(fromPlan?'回到同行攻略':'回到各国指南')+'</button><select id="bookSelect" aria-label="切换填表国家">'+fieldNames.map(x=>'<option '+(x===c?'selected':'')+' value="'+x+'">'+fieldFlag(x)+' '+x+'</option>').join('')+'</select><div class="fieldLookup"><input type="search" id="fieldQuery" aria-label="跨国家查找字段" placeholder="查字段，例如 UCI、费用、姓氏" autocomplete="off"><div role="region" aria-label="字段匹配结果" id="fieldResults" hidden></div></div><button id="bookPrint">打印全部图解</button></div>'
+ const head='<div class="bookHead"><div><small>填写指南　/　'+d.portal+'</small><h1>'+c+'填表图解</h1><div>'+d.path+'</div></div>'+fieldLink(d.links[0],'mainSource')+'</div>'
+ const note=community[c]
+ const advice=note?'<div class="storyNote"><div class="formKicker">小红书经验核对 · 个人案例</div><h3>'+note[1]+'</h3>'+note[2]+fieldLink([note[0],'查看原笔记 · 可能需登录'])+'</div>':''
+ const next=topic+1<steps.length?'<button class="primary" data-topic="'+(topic+1)+'">下一项 · '+steps[topic+1].head+' →</button>':'<button class="primary" id="finishBook">完成核对，返回 →</button>'
+ $('#book').innerHTML=top+head+fieldContext(c)+'<p class="bookFine">按常见问题分组，图示为重绘示例，非官网截图。各项按本人真实情况填写，题目、语言和顺序以当前页面为准。</p>'+
+ '<div class="bookLayout"><aside class="bookSide"><h3>填写步骤</h3><div class="bookSteps">'+aside+'</div><div class="bookCount">'+(topic+1)+' / '+steps.length+'　·　可直接跳到任一项</div></aside>'+
+ '<div class="bookBody"><section>'+paintedPanel(p,c,topic)+'<div class="bookActions"><button data-topic="'+(topic-1)+'" '+(!topic?'disabled':'')+'>← 上一项</button>'+next+'</div></section>'+sourceList(d)+advice+'</div></div><div id="printBook"><h1>'+c+' · '+d.portal+'</h1>填写图解为虚构示例，按本人资料及最新官网要求填写。'+steps.map((s,i)=>paintedPanel(s,c,i,true)).join('')+sourceList(d)+'</div>'
+ $('#bookSelect').onchange=e=>openBook(e.target.value)
+ $('#fieldQuery').oninput=e=>fieldSearch(e.target.value)
+ $('#fieldQuery').onfocus=e=>fieldSearch(e.target.value)
+ $('#fieldQuery').onkeydown=e=>{
+  if(e.key==='Escape')$('#fieldResults').hidden=true
+  if(e.key==='Enter'||e.key==='ArrowDown'){e.preventDefault();$('#fieldResults button')?.focus()}
+ }
+ const active=$('.bookSteps [aria-current]')
+ $('.bookSteps').scrollLeft=Math.max(0,active.offsetLeft-24)
+}
+function markField(idx,move=true){
+ const fields=[...document.querySelectorAll('#book [data-line]')]
+ fields.forEach((b,j)=>b.setAttribute('aria-pressed',String(j===idx)))
+ const notes=[...document.querySelectorAll('#book [data-why]')]
+ notes.forEach((n,j)=>n.classList.toggle('lit',j===idx))
+ const el=notes[idx]
+ if(!el||!move)return
+ const bounds=el.getBoundingClientRect()
+ if(bounds.bottom>innerHeight-24||bounds.top<12)el.scrollIntoView({block:'center'})
+}
+let pendingLine=null,backTop=0
+function backFromBook(){
+ const plan=returnPage?.origin==='plan'
+ backTop=(plan||returnPage?.c===formCountry)?(returnPage?.top||0):0
+ returnPage=null
+ if(plan)location.hash='plan'
+ else choose(current||0)
+}
+document.addEventListener('click',e=>{
+ const b=e.target.closest('button')
+ if(!$('#book').hidden&&!e.target.closest('.fieldLookup'))$('#fieldResults').hidden=true
+ if(!b)return
+ if(b.dataset.book){openBook(b.dataset.book,0,b.dataset.origin);return}
+ if(!b.closest('#book'))return
+ if(b.id==='bookPrint'){window.print();return}
+ if(b.id==='backToGuide'||b.id==='finishBook'){backFromBook();return}
+ if(b.hasAttribute('data-line')){markField(+b.dataset.line);return}
+ if(b.hasAttribute('data-topic')){
+  const c=b.dataset.found||formCountry,next=Number(b.dataset.topic)
+  $('#fieldResults').hidden=true
+  if(c===formCountry&&next===topic){markField(+b.dataset.focus||0);return}
+  pendingLine=b.dataset.found?+b.dataset.focus:null
+  openBook(c,next)
+ }
+})
+
+
 function switchPage(){
+ const isBook=location.hash.startsWith('#forms/')
  const plan=!location.hash||location.hash==='#plan'
- $('#guide').hidden=plan
+ $('#book').hidden=!isBook
+ $('#goForms').classList.toggle('active',isBook)
+ $('#guide').hidden=plan||isBook
  $('#planner').hidden=!plan
  $('#goPlanner').classList.toggle('active',plan)
- $('#goGuide').classList.toggle('active',!plan)
- if(!plan)render()
+ $('#goGuide').classList.toggle('active',!plan&&!isBook)
+ if(isBook)formRoute()
+ else if(!plan)render()
  else document.title='签前准备 · 同行签证规划'
- window.scrollTo(0,0)
+ window.scrollTo(0,backTop)
+ backTop=0
+ if(pendingLine!==null&&isBook){markField(pendingLine);pendingLine=null}
+ if(!isBook)returnPage=null
+}
+$('#goForms').onclick=()=>{
+ if(!$('#book').hidden)return
+ const fromPlan=!$('#planner').hidden
+ const activeJob=fromPlan&&!$('#result').hidden?output?.jobs?.[picked]:null
+ const country=activeJob?.c||((fromPlan&&output?.passport&&!$('#result').hidden)?'中国护照':countryList[current||0])
+ openBook(country,0,fromPlan?'plan':'guide')
 }
 $('#goPlanner').onclick=()=>location.hash='plan'
 $('#goGuide').onclick=()=>choose(current||0)
